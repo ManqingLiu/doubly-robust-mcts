@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv
+.env
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+experiments/dr_mcts_paper
+experiments/paper_figure
+experiments/results
+experiments/visualizations
+*.log
+
+# Results and outputs
+results/
+dr_mcts_*.json
+dr_mcts_*.csv
+dr_mcts_*.png
+
+# Claude Code
+CLAUDE.md
+
+# VirtualHome (large simulator files - download separately)
+vh/
